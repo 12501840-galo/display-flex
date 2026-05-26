@@ -1,0 +1,302 @@
+@import url('https://fonts.googleapis.com/css2?family=Herr+Von+Muellerhoff&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:wght@400;700;900&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+}
+
+.esquerda {
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(0, 0, 0, 0.04);
+    width: 22%;
+    min-width: 200px;
+    height: 100vh;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.imgPerfil {
+    margin: 0 auto;
+}
+
+.imgPerfil h2 {
+    font-family: "Poppins", sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+    color: #000;
+    margin-top: 10px;
+}
+
+.imgPerfil a img {
+    border-radius: 50%;
+    width: 170px;
+    height: 130px;
+    object-fit: cover;
+    margin-top: 10%;
+}
+
+ul {
+    list-style: none;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+ul li {
+    margin-bottom: 15px;
+}
+
+ul li a {
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.7);
+    font-weight: bold;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+}
+
+.Newsletter {
+    margin-top: auto;
+    padding: 20px 0 10px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    color: rgb(51, 51, 51);
+}
+
+.input_grupo {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    padding: 5px 10px;
+    background-color: #fff;
+    margin: 0 10px 20px;
+}
+
+.input_grupo input {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    border: none;
+    outline: none;
+    flex: 1;
+}
+
+.icone {
+    margin-left: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.icone img {
+    height: 17px;
+    width: 17px;
+}
+
+.conteudo-principal {
+    display: flex;
+    flex-direction: column;
+    width: 78%;
+    background-color: rgb(247, 247, 247);
+}
+
+.direita1 {
+    display: flex;
+    min-height: 100vh;
+}
+
+.imgcentro img {
+    height: 100%;
+    width: 520px;
+    object-fit: cover;
+    display: block;
+}
+
+.direita {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 40px;
+    position: relative;
+}
+
+.hello {
+    color: #b9b9b9;
+    font-size: 20px;
+    font-family: "Montserrat", sans-serif;
+    margin-bottom: 4px;
+    position: absolute;
+    top: 187px;
+    left: 70px;
+}
+
+.louie-bg {
+    font-family: "Montserrat", sans-serif;
+    font-size: 52px;
+    font-weight: 900;
+    color: rgb(228, 226, 226);
+    line-height: 1;
+    margin-bottom: 24px;
+    white-space: nowrap;
+}
+
+.photo {
+    color: #ccb78f;
+}
+
+.textFoto {
+    color: #000;
+    font-size: 32px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 900;
+    line-height: 1.5;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.resumeLouie {
+    font-size: 15px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    line-height: 1.8;
+    color: #999;
+    margin-bottom: 24px;
+}
+
+.fonteDiferente {
+    margin-bottom: 16px;
+    color: #000000CC;
+    font-weight: 400;
+    font-family: "Herr Von Muellerhoff";
+    font-size: 36px;
+    line-height: 1.5;
+}
+
+.lista_icones {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+}
+
+.twiter img, .facebook img, .instagram img {
+    width: 24px;
+    height: 24px;
+}
+
+.twiter, .facebook, .instagram {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.baixo1 {
+    background-color: #fff;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.follow h2 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.galeria {
+    display: flex;
+    gap: 4px;
+    justify-content: center;
+}
+
+.galeria div img {
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+footer {
+    width: 100%;
+    padding-bottom: 84px;
+    padding-top: 84px;
+    background-color: #111116e3;
+    color: #999999;
+    font-family: "Montserrat", sans-serif;
+}
+
+.conteudo3 {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+
+.recent h2, .archives h2, .question h2 {
+    color: #fff;
+    margin-bottom: 40px;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+
+}
+
+.recent ul, .archives ul, .question ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.recent ul {
+    display: flex;
+    flex-wrap: wrap;
+    width: 270px;
+}
+
+.recent ul li {
+    width: 90px;
+    height: 90px;
+    overflow: hidden;
+}
+
+.recent ul li img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.archives ul li  {
+    margin-bottom: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.archives ul li a {
+    text-decoration: none;
+    color: #999999;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.copyright {
+    margin-top: 40px;
+    font-size: 14px;
+    color: #999999;
+    font-family: "Montserrat", sans-serif;
+}
+
+
